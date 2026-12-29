@@ -1,0 +1,23 @@
+@font-face{font-family:Caslon;src:url(caslon.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:Franklin;src:url(franklin.woff2);font-weight:100 900;font-display:swap}
+:root{--am:#ffb81c;--az:#13213c;--bl:#f5f0e6}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bl);color:var(--az);font:400 1.0625rem/1.65 Franklin,Arial,sans-serif}
+.m{max-width:68rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
+a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--az);outline-offset:3px}
+h1,h2{font-family:Caslon,Georgia,serif;font-weight:700;line-height:1.12;text-wrap:balance;margin:0}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;align-items:center;padding:1.25rem 0;font-weight:600}
+nav .n{font:700 1.4rem Caslon,Georgia,serif;text-decoration:none;margin-right:auto}
+.top{background:var(--am)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center;padding:clamp(2rem,6vw,4.5rem) 0 clamp(2.5rem,7vw,5rem)}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4rem)}.hero p{font-size:1.2rem;max-width:32ch;margin:1.25rem 0 2rem}
+.hero .l{background:#fff;padding:clamp(1.25rem,4vw,2.5rem)}.hero img{width:100%;display:block}
+.b{display:inline-block;background:var(--az);color:var(--bl);padding:.85rem 1.5rem;font-weight:650;text-decoration:none}
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:1.25rem}
+ol{padding:0;margin:0;list-style:none;border-top:2px solid var(--az)}
+ol li{display:grid;grid-template-columns:14rem 1fr;gap:.25rem 2rem;padding:1.1rem 0;border-bottom:1px solid #13213c44}
+ol b{font-weight:700}
+.az{background:var(--az);color:var(--bl)}.az p{max-width:62ch}.az a:focus-visible{outline-color:var(--am)}
+.t{max-width:44rem;padding:clamp(2rem,6vw,4rem) 0}.t h1{font-size:clamp(2rem,5vw,3rem)}.t h2{font-size:1.35rem;margin:2.25rem 0 .5rem}.t p,.t ul{margin:.5rem 0}
+footer{border-top:2px solid var(--az);padding:1.75rem 0 2.5rem;display:flex;flex-wrap:wrap;gap:.5rem 1.75rem}footer span{margin-right:auto}
+@media(max-width:46rem){.hero,ol li{grid-template-columns:1fr}.hero .l{order:-1;padding:1rem 2.5rem}}
